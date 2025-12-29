@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="OpenCart Suite">
+
+    <listeners>
+        <listener class-name="utilities.TestListener"/>
+    </listeners>
+
+    <test name="Smoke Tests">
+        <classes>
+            <class name="tests.RegisterDataDrivenTest"/>
+            <class name="tests.AddToCartTest"/>
+        </classes>
+    </test>
+
+</suite>
